@@ -1,0 +1,10 @@
+-r requirements.txt
+mlflow
+pytest
+pytest-cov
+httpx
+httpx2
+ruff
+black
+matplotlib
+seaborn
